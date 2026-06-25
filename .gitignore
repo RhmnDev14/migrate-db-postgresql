@@ -1,0 +1,25 @@
+# Environment files with credentials
+.env.dev
+.env.prod
+.env.*.local
+
+# Backup files
+db_backups/
+*.dump
+*.sql
+
+# macOS
+.DS_Store
+*.swp
+*.swo
+*~
+
+# IDE
+.vscode/
+.idea/
+*.sublime-project
+*.sublime-workspace
+
+# Logs
+*.log
+logs/
